@@ -1,0 +1,7 @@
+.migrate { display: grid; gap: 10px; background: var(--card); border-radius: 20px; padding: 16px; }
+.migrate h2 { margin: 0; font-size: 1.05rem; }
+.migrate p { margin: 0; color: var(--mut); font-size: .85rem; }
+.migrate__stepper { display: grid; grid-template-columns: 64px 1fr 64px; gap: 8px; }
+.migrate__stepper button, .migrate__stepper input { min-height: 60px; min-width: 0; border-radius: 16px; background: var(--card2); font-size: 1.6rem; font-weight: 800; text-align: center; }
+.migrate__stepper input { border: 1px solid var(--line); color: var(--ink); font-family: inherit; appearance: textfield; }
+.migrate__stepper input::-webkit-inner-spin-button { appearance: none; }

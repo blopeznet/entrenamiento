@@ -1,0 +1,21 @@
+.technique { display: grid; gap: 8px; }
+.technique figure { margin: 0; background: #060c18; border-radius: 18px; padding: 8px; }
+.technique svg { display: block; width: 100%; height: auto; }
+.technique figcaption { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 16px; font-size: .75rem; color: var(--mut); padding: 4px 0; }
+.dot::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+.dot--start::before { background: #64748b; }
+.dot--end::before { background: var(--em); }
+.dot--foot::before { background: var(--amb); }
+.technique__row { display: flex; gap: 8px; }
+.technique__row p, .technique__row a { margin: 0; min-height: 56px; border-radius: 16px; background: var(--card); padding: 8px 16px; display: flex; flex-direction: column; justify-content: center; font-weight: 700; }
+.technique__row p { flex: 1; }
+.technique__row small { color: var(--mut); font-weight: 600; font-size: .7rem; }
+.technique__row a { color: #fecdd3; background: #4c0519; text-decoration: none; }
+.technique details { background: var(--card); border-radius: 16px; padding: 0 16px; }
+.technique summary { min-height: 52px; display: flex; align-items: center; justify-content: space-between; font-weight: 700; cursor: pointer; }
+.technique summary::after { content: '▾'; color: var(--mut); }
+.technique details[open] summary::after { content: '▴'; }
+.technique ol { margin: 0; padding: 0 0 16px 20px; display: grid; gap: 8px; }
+.technique__mistake { margin: 0; font-size: .9rem; color: #fda4af; padding: 4px; }
+.svg-arrow-pulse { animation: pulse 2s infinite ease-in-out; }
+@keyframes pulse { 50% { opacity: .5; } }

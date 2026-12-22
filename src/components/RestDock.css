@@ -1,0 +1,15 @@
+.dock { position: relative; overflow: hidden; background: var(--card); border-radius: 20px 20px 0 0; padding: 10px 12px 8px; display: grid; gap: 8px; }
+.dock__fill { position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--mut); transform-origin: left; transition: transform .25s linear; }
+.dock--run { background: #2a1e06; }
+.dock--run .dock__fill { background: var(--amb); }
+.dock--fin { background: var(--em-bg); animation: flash .6s 3; }
+@keyframes flash { 50% { background: #10704f; } }
+.dock__timer, .dock__presets { display: flex; gap: 8px; align-items: center; }
+.dock__time { flex: 1; text-align: left; min-height: 52px; }
+.dock__time b { display: block; font-size: 1.9rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.dock__time small { color: var(--mut); font-weight: 700; font-size: .72rem; }
+.dock__add, .dock__play, .dock__presets button { min-height: 52px; border-radius: 14px; background: var(--card2); font-weight: 800; padding: 0 16px; }
+.dock__presets button { flex: 1; padding: 0 4px; }
+.dock__play { min-width: 112px; background: var(--ink); color: var(--bg); }
+.dock--run .dock__play { background: var(--amb); }
+.dock__nav { display: grid; grid-template-columns: 64px 1fr; gap: 8px; }

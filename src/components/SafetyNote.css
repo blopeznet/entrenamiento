@@ -1,0 +1,5 @@
+.safety { background: #2b1d05; border: 1px solid #6b4a10; border-radius: 16px; padding: 0 14px; font-size: .9rem; color: #fef3c7; }
+.safety summary { min-height: 48px; display: flex; align-items: center; justify-content: space-between; gap: 8px; font-weight: 800; color: #fde68a; cursor: pointer; }
+.safety summary::after { content: '▾'; }
+.safety[open] summary::after { content: '▴'; }
+.safety p { margin: 0 0 12px; }

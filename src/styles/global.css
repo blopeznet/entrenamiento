@@ -1,0 +1,19 @@
+:root {
+  --bg: #0a0f1a; --card: #172033; --card2: #0f1626; --line: #35415c;
+  --ink: #f8fafc; --mut: #9aa8bd; --em: #34d399; --em-bg: #0c3029; --on-em: #04210f; --amb: #fbbf24;
+  --pad: 14px;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.45 system-ui, -apple-system, sans-serif; overscroll-behavior-y: none; }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; padding: 0; touch-action: manipulation; user-select: none; }
+button:disabled { opacity: .35; cursor: default; }
+button:active:not(:disabled) { transform: scale(.97); }
+.app { max-width: 520px; margin: 0 auto; padding: 0 var(--pad); }
+.app__main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 4px 0 calc(var(--bottom, 200px) + 16px); }
+.app__bottom { position: fixed; left: 0; right: 0; bottom: 0; max-width: 520px; margin: 0 auto; z-index: 6; }
+.btn { min-height: 52px; padding: 0 16px; border-radius: 14px; background: var(--card2); border: 1px solid var(--line); font-weight: 800; }
+.btn--primary { background: var(--em); border-color: var(--em); color: var(--on-em); }
+.btn--danger { color: #fda4af; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

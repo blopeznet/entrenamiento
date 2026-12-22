@@ -1,0 +1,8 @@
+.progress { display: grid; gap: 12px; }
+.progress h2 { margin: 0; font-size: 1.2rem; display: flex; justify-content: space-between; }
+.progress h2 span { color: var(--em); }
+.progress__grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; }
+.progress__grid button { aspect-ratio: 1; border-radius: 12px; background: var(--card); font-weight: 800; border: 2px solid transparent; }
+.progress__grid button.part { background: #2a1e06; color: var(--amb); }
+.progress__grid button.ok { background: var(--em); color: var(--on-em); }
+.progress__grid button.on { border-color: var(--ink); }

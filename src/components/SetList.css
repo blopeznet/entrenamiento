@@ -1,0 +1,8 @@
+.sets { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.set { width: 100%; min-height: 64px; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 16px; border-radius: 18px; background: var(--card); border: 2px solid transparent; text-align: left; }
+.set b { display: block; font-size: 1.05rem; }
+.set small { color: var(--mut); font-size: .85rem; }
+.set i { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; font-style: normal; font-weight: 900; color: transparent; flex: none; }
+.set--next { border-color: var(--em); }
+.set--done { background: var(--em-bg); }
+.set--done i { background: var(--em); border-color: var(--em); color: var(--on-em); }

@@ -1,0 +1,11 @@
+.daylist { display: grid; gap: 12px; }
+.daylist h2 { margin: 0 0 4px; font-size: 1.05rem; }
+.daylist header p { margin: 0; color: var(--mut); font-size: .85rem; }
+.daylist ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.daylist li { display: flex; align-items: center; gap: 8px; background: var(--card); border-radius: 18px; padding: 8px; }
+.daylist li.ok { background: var(--em-bg); }
+.daylist__open { flex: 1; min-width: 0; text-align: left; min-height: 52px; padding: 0 8px; }
+.daylist__open b { display: block; }
+.daylist__open small { color: var(--mut); }
+.daylist__check { width: 52px; height: 52px; border-radius: 14px; border: 2px solid var(--line); color: var(--mut); font-weight: 900; flex: none; }
+.daylist li.ok .daylist__check { background: var(--em); border-color: var(--em); color: var(--on-em); }

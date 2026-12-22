@@ -1,0 +1,15 @@
+.exercise { display: grid; gap: 12px; }
+.exercise__steps { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; }
+.exercise__steps button { min-height: 44px; border-radius: 12px; background: var(--card); color: var(--mut); font-weight: 800; border: 2px solid transparent; }
+.exercise__steps button.ok { background: var(--em-bg); color: var(--em); }
+.exercise__steps button.on { border-color: var(--em); color: var(--ink); }
+.exercise__head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.exercise__head h1 { margin: 0 0 4px; font-size: 1.45rem; line-height: 1.15; }
+.exercise__head p { margin: 0; color: var(--mut); font-size: .85rem; }
+.exercise__rx { flex: none; text-align: center; max-width: 110px; }
+.exercise__rx b { display: block; font-size: 2rem; line-height: 1.1; color: var(--em); white-space: nowrap; }
+.exercise__rx small { display: block; color: var(--mut); font-size: .7rem; font-weight: 700; }
+.note { margin: 0; border-radius: 16px; padding: 12px 14px; font-size: .9rem; border-left: 4px solid; }
+.note--sky { background: #082f49; border-color: #38bdf8; }
+.note--violet { background: #2e1065; border-color: #a78bfa; }
+.note--em { background: #022c22; border-color: var(--em); }
