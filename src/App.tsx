@@ -5,6 +5,7 @@ import { Header } from './components/Header'
 import { ProgressView } from './components/ProgressView'
 import { RestDock } from './components/RestDock'
 import { SafetyNote } from './components/SafetyNote'
+import { SettingsView } from './components/SettingsView'
 import { Sheet } from './components/Sheet'
 import { TabBar, type Tab } from './components/TabBar'
 import { completeThrough, doneCount, getSets, isDayDone, isExerciseDone, resetDay, setSets, type Progress } from './domain/progress'
@@ -47,7 +48,7 @@ export function App() {
 
   const changeTab = (next: Tab) => {
     setTab(next)
-    if (next !== 'progress') setProgress((p) => ({ ...p, viewMode: next }))
+    if (next === 'step' || next === 'over') setProgress((p) => ({ ...p, viewMode: next }))
   }
   const selectExercise = (i: number) => setProgress((p) => ({ ...p, currentExIndex: i }))
   const selectDay = (d: number) => {
@@ -94,6 +95,7 @@ export function App() {
             onApply={(n) => { setUndo(progress); setProgress(completeThrough(progress, n)) }}
             onUndo={undo && (() => { setProgress(undo); setUndo(undefined) })} />
         )}
+        {tab === 'settings' && <SettingsView progress={progress} />}
       </main>
 
       <div className="app__bottom" ref={bottom}>

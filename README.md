@@ -12,6 +12,7 @@ Proyecto personal, sin ánimo de lucro, publicado como muestra. PWA pensada para
 - Vistas Entreno, Lista del día y Progreso (rejilla de 60 días).
 - Diagrama, tempo, instrucciones y vídeo de cada ejercicio.
 - "Días ya completados": marca de golpe los primeros N días.
+- Ajustes: descarga del entrenamiento en Markdown, para pedir a una IA rutinas o ejercicios nuevos.
 - La pantalla no se apaga durante el entreno, si el navegador lo permite.
 - Instalable en la pantalla de inicio y usable sin conexión.
 

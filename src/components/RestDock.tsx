@@ -37,6 +37,9 @@ export function RestDock({ timer, ems, canGoBack, nextLabel, nextReady, onBack, 
           <b>{mmss(left)}</b>
           <small aria-live="polite">{status} {presets ? '▾' : '▴'}</small>
         </button>
+        {!ems && (
+          <button className="dock__add" disabled={running && left <= 45} onClick={() => timer.start(45)} aria-label="Bajar descanso a 45 segundos">45 s</button>
+        )}
         {!ems && <button className="dock__add" onClick={() => timer.add(15)}>+15</button>}
         <button className="dock__play" onClick={timer.toggle}>{running ? 'Pausar' : finished ? 'Repetir' : left < total ? 'Seguir' : 'Iniciar'}</button>
       </div>

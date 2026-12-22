@@ -5,11 +5,12 @@
 .dock--fin { background: var(--em-bg); animation: flash .6s 3; }
 @keyframes flash { 50% { background: #10704f; } }
 .dock__timer, .dock__presets { display: flex; gap: 8px; align-items: center; }
-.dock__time { flex: 1; text-align: left; min-height: 52px; }
+.dock__time { flex: 1; min-width: 0; white-space: nowrap; text-align: left; min-height: 52px; }
 .dock__time b { display: block; font-size: 1.9rem; line-height: 1; font-variant-numeric: tabular-nums; }
 .dock__time small { color: var(--mut); font-weight: 700; font-size: .72rem; }
 .dock__add, .dock__play, .dock__presets button { min-height: 52px; border-radius: 14px; background: var(--card2); font-weight: 800; padding: 0 16px; }
 .dock__presets button { flex: 1; padding: 0 4px; }
-.dock__play { min-width: 112px; background: var(--ink); color: var(--bg); }
+.dock__add { padding: 0 12px; white-space: nowrap; }
+.dock__play { min-width: 96px; background: var(--ink); color: var(--bg); }
 .dock--run .dock__play { background: var(--amb); }
 .dock__nav { display: grid; grid-template-columns: 64px 1fr; gap: 8px; }

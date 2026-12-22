@@ -1,11 +1,12 @@
 import './TabBar.css'
 
-export type Tab = 'step' | 'over' | 'progress'
+export type Tab = 'step' | 'over' | 'progress' | 'settings'
 
 const TABS: [Tab, string, string][] = [
   ['step', '🏋️', 'Entreno'],
   ['over', '📋', 'Lista'],
   ['progress', '📅', 'Progreso'],
+  ['settings', '⚙️', 'Ajustes'],
 ]
 
 export function TabBar({ tab, onChange }: { tab: Tab; onChange: (tab: Tab) => void }) {
