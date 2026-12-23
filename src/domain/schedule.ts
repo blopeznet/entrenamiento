@@ -37,14 +37,13 @@ const WEEK: { block: string; ids: ExerciseId[] }[] = [
 
 /** Hasta qué día llega cada peso de mancuerna en los ejercicios principales. */
 export const STAGES = [
-  { from: 35, to: 60, kg: '5' },
-  { from: 61, to: 90, kg: '5–6' },
-  { from: 91, to: 120, kg: '7' },
-  { from: 121, to: 150, kg: '8' },
-  { from: 151, to: 180, kg: '9–10' },
+  { from: 35, to: 60, kg: '4' },
+  { from: 61, to: 100, kg: '6' },
+  { from: 101, to: 140, kg: '8' },
+  { from: 141, to: 180, kg: '10' },
 ]
 const HEAVY: ExerciseId[] = ['arnold_press', 'press', 'reverse_row', 'row', 'zottman_curl', 'hammer_curl', 'shrug']
-/** Hombro pequeño: 2,5 kg, como mucho 5. */
+/** Hombro pequeño: 2,5 kg, como mucho 4. */
 const SMALL: ExerciseId[] = ['scaption', 'external_rotation', 'lateral', 'rear_delt']
 
 const stageOf = (day: number) => STAGES.find((s) => day <= s.to)!
@@ -69,7 +68,7 @@ function longDay(day: number): Day {
     let load = exercise.load
     if (HEAVY.includes(id) && !light) load = `2 mancuernas de ${stage.kg} kg`
     else if (id === 'pullover') load = `1 mancuerna de ${stage.kg} kg`
-    else if (SMALL.includes(id) && day > 90 && block !== 'Recuperación') load = '2 mancuernas de 2,5–5 kg'
+    else if (SMALL.includes(id) && day > 90 && block !== 'Recuperación') load = '2 mancuernas de 2,5–4 kg'
     else if (id === 'curl' || id === 'triceps') load = exercise.load
     return { exercise, sets, reps: SMALL.includes(id) ? reps + 4 : reps, load }
   })

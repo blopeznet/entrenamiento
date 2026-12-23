@@ -35,7 +35,7 @@ export function buildContext(progress: Progress): string {
 ## Condiciones
 - Tren superior y core, siempre sentado en silla firme sin ruedas. Sin cargar las piernas.
 - Si hay una pierna o pie lesionado, va apoyado en alto (otra silla o cojín), sin hacer fuerza.
-- Material: dos mancuernas de 2,5 kg, dos mancuernas ajustables de 5 a 10 kg (empezando en 5), un disco de 5 kg, silla y cinturón abdominal EMS.
+- Material: dos mancuernas de 2,5 kg, dos mancuernas ajustables a 4, 6, 8 o 10 kg, un disco de 5 kg, silla y cinturón abdominal EMS.
 - EMS: 15–20 min, solo en reposo, nunca sobre piel irritada.
 
 ## Estado actual

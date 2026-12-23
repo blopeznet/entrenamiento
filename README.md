@@ -23,7 +23,7 @@ Proyecto personal, sin ánimo de lucro, publicado como muestra. PWA pensada para
 | 1–14 | Adaptación | Base |
 | 15–30 | Consolidación | A (impares) / B (pares) |
 | 31–34 | Progresión | A / B |
-| 35–180 | Fuerza, 5 a 10 kg | Empuje, tirón, core, ligero, recuperación |
+| 35–180 | Fuerza, 4 a 10 kg | Empuje, tirón, core, ligero, recuperación |
 
 Descarga: cada 10 días hasta el 34; después, una semana de cada cuatro.
 
