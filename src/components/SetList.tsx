@@ -4,6 +4,8 @@ import './SetList.css'
 function detail({ exercise, reps }: PlannedExercise) {
   if (exercise.isEms) return '15–20 min en reposo'
   if (exercise.id === 'triceps') return `${reps} der + ${reps} izq`
+  if (exercise.id === 'plate_twist') return `${reps} der + ${reps} izq`
+  if (exercise.id === 'plate_halo') return `${reps} + ${reps} (cada sentido)`
   if (exercise.id === 'row') return `${reps} reps (2 brazos)`
   return `${reps} reps`
 }

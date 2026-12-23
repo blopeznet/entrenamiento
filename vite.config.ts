@@ -12,7 +12,7 @@ export default defineConfig({
       includeAssets: ['icon.svg', 'apple-touch-icon.png'],
       workbox: { globPatterns: ['**/*.{js,css,html,svg,png}'] },
       manifest: {
-        name: 'Rutina sentada 60 días',
+        name: 'Rutina sentada 180 días',
         short_name: 'Entreno',
         lang: 'es',
         display: 'standalone',

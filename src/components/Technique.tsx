@@ -9,7 +9,7 @@ export function Technique({ exercise }: { exercise: Exercise }) {
       <figure>
         {/* SVG propio del repo, incluido en el build */}
         <div dangerouslySetInnerHTML={{ __html: diagrams[`../assets/diagrams/${exercise.id}.svg`] }} />
-        <figcaption><span className="dot dot--start">Inicio</span><span className="dot dot--end">Final</span><span className="dot dot--foot">Pie elevado</span></figcaption>
+        <figcaption><span className="dot dot--start">Inicio</span><span className="dot dot--end">Final</span><span className="dot dot--foot">Pie en descarga</span></figcaption>
       </figure>
       <div className="technique__row">
         <p><small>Tempo</small>{exercise.tempo}</p>

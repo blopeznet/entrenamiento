@@ -35,6 +35,7 @@ export function ExerciseView({ day, index, done, onToggleSet, onSelectExercise, 
         <div>
           <h1>{exercise.title}</h1>
           <p>{exercise.muscle}</p>
+          {planned.load && <p><b>🏋️ {planned.load}</b></p>}
         </div>
         <div className="exercise__rx">
           <b>{exercise.isEms ? '15–20' : `${planned.sets}×${planned.reps}`}</b>

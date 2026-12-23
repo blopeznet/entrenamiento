@@ -3,6 +3,7 @@ import type { Exercise, ExerciseId } from './types'
 export const EXERCISES: Record<ExerciseId, Exercise> = {
   "press": {
     "id": "press",
+    "load": "2 mancuernas",
     "title": "Press de hombros sentado",
     "muscle": "Hombros (deltoides) y tríceps",
     "tempo": "1s subir · 3s bajar",
@@ -10,8 +11,8 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
     "restNextExercise": 90,
     "shortTag": "Ambos brazos juntos",
     "instructions": [
-      "Apoya toda la espalda en el respaldo de la silla y coloca un pie elevado sobre un taburete.",
-      "Sujeta las dos mancuernas de 2,5 kg a la altura de tus orejas con las palmas mirando hacia adelante.",
+      "Apoya toda la espalda en el respaldo de la silla y coloca el pie lesionado apoyado en otra silla o en un cojín.",
+      "Sujeta las dos mancuernas a la altura de tus orejas con las palmas mirando hacia adelante.",
       "Empuja hacia arriba hasta casi estirar los brazos (sin chocar las pesas) y baja despacio contando 3 segundos."
     ],
     "mistake": "No arquees la zona lumbar separándola del respaldo ni empujes con las piernas contra el suelo.",
@@ -22,6 +23,7 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
   },
   "row": {
     "id": "row",
+    "load": "2 mancuernas",
     "title": "Remo inclinado sentado",
     "muscle": "Espalda alta, dorsal y postura",
     "tempo": "1s tirar · 3s bajar",
@@ -45,6 +47,7 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
   },
   "curl": {
     "id": "curl",
+    "load": "2 mancuernas",
     "title": "Curl de bíceps sentado",
     "muscle": "Bíceps y antebrazos",
     "tempo": "1s subir · 3s bajar",
@@ -64,6 +67,7 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
   },
   "triceps": {
     "id": "triceps",
+    "load": "1 mancuerna de 2,5 kg",
     "title": "Extensión de tríceps tras nuca (a un brazo)",
     "muscle": "Tríceps (parte posterior del brazo)",
     "tempo": "1s subir · 3s bajar",
@@ -71,7 +75,7 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
     "restNextExercise": 90,
     "shortTag": "POR CADA BRAZO",
     "instructions": [
-      "Sube una mancuerna de 2,5 kg por encima de la cabeza con el brazo estirado; sujeta suavemente ese codo con tu mano libre.",
+      "Sube una mancuerna por encima de la cabeza con el brazo estirado; sujeta suavemente ese codo con tu mano libre.",
       "Dobla el codo dejando bajar la mancuerna por detrás de la cabeza en 3 segundos hasta que el antebrazo quede horizontal.",
       "Vuelve a estirar hacia el techo apretando el tríceps. Al terminar las repeticiones de ese brazo, cambia al otro antes de descansar."
     ],
@@ -87,6 +91,7 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
   },
   "lateral": {
     "id": "lateral",
+    "load": "2 mancuernas",
     "title": "Elevaciones laterales sentado",
     "muscle": "Hombro lateral (anchura y estabilidad)",
     "tempo": "1s subir · 3s bajar",
@@ -106,6 +111,7 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
   },
   "front_raise": {
     "id": "front_raise",
+    "load": "2 mancuernas",
     "title": "Elevaciones frontales sentado",
     "muscle": "Hombro anterior (deltoides frontal)",
     "tempo": "1s subir · 3s bajar",
@@ -125,6 +131,7 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
   },
   "hammer_curl": {
     "id": "hammer_curl",
+    "load": "2 mancuernas",
     "title": "Curl martillo sentado",
     "muscle": "Braquiorradial, bíceps y antebrazo",
     "tempo": "1s subir · 3s bajar",
@@ -144,6 +151,7 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
   },
   "rear_delt": {
     "id": "rear_delt",
+    "load": "2 mancuernas",
     "title": "Pájaro / Deltoides posterior sentado",
     "muscle": "Hombro posterior y romboides",
     "tempo": "1s abrir · 3s bajar",
@@ -167,6 +175,7 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
   },
   "pullover": {
     "id": "pullover",
+    "load": "1 mancuerna de 2,5 kg",
     "title": "Pullover con mancuerna sentado",
     "muscle": "Dorsal, pectoral y estabilidad del core",
     "tempo": "1s tirar · 3s extender",
@@ -188,8 +197,209 @@ export const EXERCISES: Record<ExerciseId, Exercise> = {
       "text": "Sujeta una o dos mancuernas con ambos brazos semidoblados y mantén las costillas recogidas sin arquear la espalda baja."
     }
   },
+  "arnold_press": {
+    "id": "arnold_press",
+    "load": "2 mancuernas",
+    "title": "Press Arnold sentado",
+    "muscle": "Hombros (los tres haces) y tríceps",
+    "tempo": "2s subir girando · 3s bajar",
+    "restSeries": 90,
+    "restNextExercise": 90,
+    "shortTag": "Ambos brazos juntos",
+    "instructions": [
+      "Siéntate con toda la espalda en el respaldo; el pie lesionado, apoyado en otra silla o en un cojín, sin hacer fuerza.",
+      "Mancuernas frente a los hombros, palmas hacia ti.",
+      "Sube girando las muñecas hasta acabar con las palmas al frente; baja deshaciendo el giro."
+    ],
+    "mistake": "No arquees la lumbar ni empujes con las piernas.",
+    "prescriptionUnit": "Series × Reps",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
+  "plate_press": {
+    "id": "plate_press",
+    "load": "Disco de 5 kg",
+    "title": "Press de pecho con disco al frente",
+    "muscle": "Pectoral, hombro anterior y tríceps",
+    "tempo": "2s empujar · 3s volver",
+    "restSeries": 60,
+    "restNextExercise": 75,
+    "shortTag": "Apretando el disco",
+    "instructions": [
+      "Siéntate con toda la espalda en el respaldo; el pie lesionado, apoyado en otra silla o en un cojín, sin hacer fuerza.",
+      "Sujeta el disco de 5 kg entre las palmas, pegado al pecho, apretando hacia dentro.",
+      "Empuja al frente hasta casi estirar los brazos sin dejar de apretar y vuelve despacio."
+    ],
+    "mistake": "No dejes de apretar el disco ni separes la espalda del respaldo.",
+    "prescriptionUnit": "Series × Reps",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
+  "scaption": {
+    "id": "scaption",
+    "load": "2 mancuernas",
+    "title": "Elevación en Y (plano escapular)",
+    "muscle": "Hombro y estabilidad de la escápula",
+    "tempo": "1s subir · 3s bajar",
+    "restSeries": 45,
+    "restNextExercise": 75,
+    "shortTag": "Ligero · Pulgares arriba",
+    "instructions": [
+      "Siéntate con toda la espalda en el respaldo; el pie lesionado, apoyado en otra silla o en un cojín, sin hacer fuerza.",
+      "Mancuernas a los lados, pulgares hacia arriba.",
+      "Sube en diagonal (entre frente y lateral), formando una Y, hasta la altura de los hombros."
+    ],
+    "mistake": "No subas por encima del hombro ni encojas los trapecios.",
+    "prescriptionUnit": "Series × Reps",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
+  "plate_triceps": {
+    "id": "plate_triceps",
+    "load": "Disco de 5 kg",
+    "title": "Extensión de tríceps con disco (dos manos)",
+    "muscle": "Tríceps",
+    "tempo": "1s subir · 3s bajar",
+    "restSeries": 60,
+    "restNextExercise": 90,
+    "shortTag": "Ambas manos",
+    "instructions": [
+      "Siéntate erguido, core activo.",
+      "Sujeta el disco de 5 kg con ambas manos sobre la cabeza.",
+      "Baja por detrás de la cabeza doblando solo los codos y estira de nuevo."
+    ],
+    "mistake": "No abras los codos ni arquees la lumbar.",
+    "prescriptionUnit": "Series × Reps",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
+  "plate_twist": {
+    "id": "plate_twist",
+    "load": "Disco de 5 kg",
+    "title": "Giro de tronco con disco",
+    "muscle": "Oblicuos y core",
+    "tempo": "2s por lado, sin impulso",
+    "restSeries": 45,
+    "restNextExercise": 60,
+    "shortTag": "POR CADA LADO",
+    "instructions": [
+      "Siéntate con la espalda erguida, algo separada del respaldo; el pie lesionado, apoyado en otra silla o en un cojín, sin hacer fuerza.",
+      "Sujeta el disco junto al abdomen con los codos pegados.",
+      "Gira el tronco a un lado, vuelve al centro y gira al otro. La cadera no se mueve."
+    ],
+    "mistake": "No gires con impulso ni empujes con los pies.",
+    "prescriptionUnit": "Por lado",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
+  "reverse_row": {
+    "id": "reverse_row",
+    "load": "2 mancuernas",
+    "title": "Remo supino inclinado sentado",
+    "muscle": "Dorsal, espalda media y bíceps",
+    "tempo": "1s tirar · 3s bajar",
+    "restSeries": 90,
+    "restNextExercise": 90,
+    "shortTag": "Palmas al frente · Ambos brazos",
+    "instructions": [
+      "Siéntate hacia el borde de la silla e inclina el torso ~40° con la espalda recta (o apoya el pecho en los muslos).",
+      "Mancuernas colgando, palmas mirando al frente.",
+      "Tira de ambas hacia la cadera con los codos pegados, junta omóplatos 1 s y baja."
+    ],
+    "mistake": "No redondees la espalda baja ni tires con impulso.",
+    "prescriptionUnit": "Series × Reps",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
+  "zottman_curl": {
+    "id": "zottman_curl",
+    "load": "2 mancuernas",
+    "title": "Curl Zottman sentado",
+    "muscle": "Bíceps y antebrazo",
+    "tempo": "1s subir · 3s bajar",
+    "restSeries": 60,
+    "restNextExercise": 75,
+    "shortTag": "Giro arriba",
+    "instructions": [
+      "Siéntate con toda la espalda en el respaldo; el pie lesionado, apoyado en otra silla o en un cojín, sin hacer fuerza.",
+      "Sube las mancuernas con las palmas hacia arriba.",
+      "Arriba gira las palmas hacia abajo, baja en 3 s y vuelve a girar al final."
+    ],
+    "mistake": "No muevas los codos ni balancees el tronco.",
+    "prescriptionUnit": "Series × Reps",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
+  "external_rotation": {
+    "id": "external_rotation",
+    "load": "2 mancuernas",
+    "title": "Rotación externa en W",
+    "muscle": "Manguito rotador y postura",
+    "tempo": "2s abrir · 2s volver",
+    "restSeries": 45,
+    "restNextExercise": 60,
+    "shortTag": "Ligero · Cuida el hombro",
+    "instructions": [
+      "Siéntate con toda la espalda en el respaldo; el pie lesionado, apoyado en otra silla o en un cojín, sin hacer fuerza.",
+      "Codos doblados a 90° y pegados a las costillas, palmas arriba, mancuernas.",
+      "Abre los antebrazos hacia fuera formando una W y vuelve despacio."
+    ],
+    "mistake": "No separes los codos del cuerpo ni fuerces el rango.",
+    "prescriptionUnit": "Series × Reps",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
+  "shrug": {
+    "id": "shrug",
+    "load": "2 mancuernas",
+    "title": "Encogimientos de hombros sentado",
+    "muscle": "Trapecio",
+    "tempo": "1s subir · 1s pausa · 3s bajar",
+    "restSeries": 60,
+    "restNextExercise": 75,
+    "shortTag": "Ambos brazos juntos",
+    "instructions": [
+      "Siéntate erguido con las mancuernas colgando a los lados.",
+      "Sube los hombros en vertical hacia las orejas, sin doblar los codos.",
+      "Aguanta 1 s y baja en 3 s."
+    ],
+    "mistake": "No hagas círculos con los hombros ni adelantes la cabeza.",
+    "prescriptionUnit": "Series × Reps",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
+  "plate_halo": {
+    "id": "plate_halo",
+    "load": "Disco de 5 kg",
+    "title": "Halo con disco",
+    "muscle": "Core y movilidad de hombro",
+    "tempo": "3–4s por vuelta",
+    "restSeries": 45,
+    "restNextExercise": 60,
+    "shortTag": "POR CADA SENTIDO",
+    "instructions": [
+      "Siéntate erguido, costillas recogidas.",
+      "Sujeta el disco de 5 kg frente al pecho.",
+      "Rodea la cabeza con el disco en círculo lento; completa las vueltas y cambia de sentido."
+    ],
+    "mistake": "No muevas el tronco ni acerques el disco a la nuca con impulso.",
+    "prescriptionUnit": "Por sentido",
+    "videoUrl": null,
+    "isEms": false,
+    "note": null
+  },
   "ems": {
     "id": "ems",
+    "load": null,
     "title": "Cinturón abdominal EMS",
     "muscle": "Zona media / Core (activación en reposo)",
     "tempo": "15–20 min · Intensidad cómoda",

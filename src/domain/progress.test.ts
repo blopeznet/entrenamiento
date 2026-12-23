@@ -21,10 +21,10 @@ describe('completeThrough', () => {
     expect(getSets(completeThrough(partial, 3).completedSets, 4, 0)).toEqual([true, false, false])
   })
 
-  it('admite 0 y 60', () => {
+  it('admite 0 y el total', () => {
     expect(completeThrough(completeThrough(INITIAL, 9), 0).completedSets).toEqual({})
-    const all = completeThrough(INITIAL, 60)
-    expect(all.currentDay).toBe(60)
+    const all = completeThrough(INITIAL, 180)
+    expect(all.currentDay).toBe(180)
     expect(SCHEDULE.every((d) => isDayDone(all.completedSets, d.day))).toBe(true)
   })
 })

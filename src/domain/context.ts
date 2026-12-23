@@ -18,6 +18,7 @@ export function buildContext(progress: Progress): string {
   const exercises = Object.values(EXERCISES).map((e) => [
     `### ${e.title} (\`${e.id}\`)`,
     `- Músculo: ${e.muscle}`,
+    ...(e.load ? [`- Peso: ${e.load}`] : []),
     `- Tempo: ${e.tempo}`,
     `- Descanso: ${e.restSeries}s entre series, ${e.restNextExercise}s antes del siguiente ejercicio`,
     `- Unidad: ${e.prescriptionUnit} (${e.shortTag})`,
@@ -33,8 +34,8 @@ export function buildContext(progress: Progress): string {
 
 ## Condiciones
 - Tren superior y core, siempre sentado en silla firme sin ruedas. Sin cargar las piernas.
-- Si hay una pierna o pie lesionado, va apoyado en alto sobre un taburete, sin hacer fuerza.
-- Material: dos mancuernas de 2,5 kg, silla, taburete y cinturón abdominal EMS.
+- Si hay una pierna o pie lesionado, va apoyado en alto (otra silla o cojín), sin hacer fuerza.
+- Material: dos mancuernas de 2,5 kg, dos mancuernas ajustables de 5 a 10 kg (empezando en 5), un disco de 5 kg, silla y cinturón abdominal EMS.
 - EMS: 15–20 min, solo en reposo, nunca sobre piel irritada.
 
 ## Estado actual
@@ -45,7 +46,7 @@ export function buildContext(progress: Progress): string {
 ## Fases
 ${phases.join('\n')}
 
-Cada 10 días hay sesión de descarga (menos series y repeticiones).
+Hay sesiones de descarga periódicas (menos series y repeticiones). Se entrena a diario.
 
 ## Plan completo (series×repeticiones)
 | Día | Bloque | Min | Ejercicios |

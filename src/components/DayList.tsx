@@ -26,7 +26,7 @@ export function DayList({ day, done, onOpen, onToggleAll, onReset }: Props) {
             <li key={p.exercise.id} className={ok ? 'ok' : ''}>
               <button className="daylist__open" onClick={() => onOpen(i)}>
                 <b>{p.exercise.title}</b>
-                <small>{p.exercise.isEms ? '15–20 min' : `${p.sets} × ${p.reps}`} · {sets.filter(Boolean).length}/{sets.length} hechas</small>
+                <small>{p.exercise.isEms ? '15–20 min' : `${p.sets} × ${p.reps}`} {p.load && ` · ${p.load}`} · {sets.filter(Boolean).length}/{sets.length} hechas</small>
               </button>
               <button className="daylist__check" aria-pressed={ok} aria-label={`Marcar ${p.exercise.title} como hecho`} onClick={() => onToggleAll(i)}>✓</button>
             </li>

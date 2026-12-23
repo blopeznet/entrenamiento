@@ -7,12 +7,12 @@ describe('buildContext', () => {
   const md = buildContext(completeThrough(INITIAL, 17))
 
   it('refleja el estado actual', () => {
-    expect(md).toContain('Día en curso: 18 de 60 (Bloque B)')
+    expect(md).toContain('Día en curso: 18 de 180 (Bloque B)')
     expect(md).toContain('Días completados: 17')
   })
 
-  it('incluye todos los ejercicios y los 60 días', () => {
+  it('incluye todos los ejercicios y los 180 días', () => {
     for (const id of Object.keys(EXERCISES)) expect(md).toContain(`(\`${id}\`)`)
-    expect(md.match(/^\| \d+ \|/gm)).toHaveLength(60)
+    expect(md.match(/^\| \d+ \|/gm)).toHaveLength(180)
   })
 })

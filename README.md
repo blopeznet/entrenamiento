@@ -1,6 +1,6 @@
-# Rutina sentada · 60 días
+# Rutina sentada · 180 días
 
-Proyecto personal, sin ánimo de lucro, publicado como muestra. PWA pensada para el móvil: un plan de 60 días de tren superior y core, sentado y con mancuernas ligeras.
+Proyecto personal, sin ánimo de lucro, publicado como muestra. PWA pensada para el móvil: un plan de 180 días de tren superior y core, sentado y con mancuernas ligeras.
 
 **Web:** https://blopeznet.github.io/entrenamiento/
 
@@ -9,7 +9,7 @@ Proyecto personal, sin ánimo de lucro, publicado como muestra. PWA pensada para
 ## Funciones
 
 - Series como botones grandes; el descanso arranca solo (con sonido y vibración donde el navegador lo permite).
-- Vistas Entreno, Lista del día y Progreso (rejilla de 60 días).
+- Vistas Entreno, Lista del día y Progreso (rejilla de 180 días).
 - Diagrama, tempo, instrucciones y vídeo de cada ejercicio.
 - "Días ya completados": marca de golpe los primeros N días.
 - Ajustes: descarga del entrenamiento en Markdown, para pedir a una IA rutinas o ejercicios nuevos.
@@ -22,10 +22,10 @@ Proyecto personal, sin ánimo de lucro, publicado como muestra. PWA pensada para
 | --- | --- | --- |
 | 1–14 | Adaptación | Base |
 | 15–30 | Consolidación | A (impares) / B (pares) |
-| 31–45 | Progresión | A / B |
-| 46–60 | Refuerzo final | A / B |
+| 31–34 | Progresión | A / B |
+| 35–180 | Fuerza, 5 a 10 kg | Empuje, tirón, core, ligero, recuperación |
 
-Cada 10 días hay una sesión ligera de descarga.
+Descarga: cada 10 días hasta el 34; después, una semana de cada cuatro.
 
 ## Privacidad
 
